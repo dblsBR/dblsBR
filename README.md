@@ -3,7 +3,7 @@ Hi there, my name is Daniel and I am an Assistant Professor in the Department of
 
 You can reach me at: dlopesdasilva@floridapoly.edu.
 
-My CV can be found here (last update Nov 2026): [CV_DanielSilva](https://github.com/dblsBR/dblsBR/blob/6899c5af8abfe7697421ccb6bef71e5d23b59afa/CV_DanielSilva.pdf).
+My CV can be found here (last update Nov 2026): [CV_DanielSilva](https://github.com/dblsBR/dblsBR/blob/35ff583de8df6f3d45e2d6055ce147cfafb8020b/CV_DanielSilva.pdf).
 
 
 ### Updates (Nov 2026):
