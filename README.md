@@ -3,11 +3,12 @@ Hi there, my name is Daniel and I am an Assistant Professor in the Department of
 
 You can reach me at: dlopesdasilva@floridapoly.edu.
 
-My CV can be found here (last update Nov 2026): [CV_DanielSilva](https://github.com/dblsBR/dblsBR/blob/35ff583de8df6f3d45e2d6055ce147cfafb8020b/CV_DanielSilva.pdf).
+My CV can be found here (last update Dec 2026): [CV_DanielSilva](https://github.com/dblsBR/dblsBR/blob/7bd3c6f2065a0c42a456030002ca1a9ca9b1cbeb/CV_DanielSilva.pdf).
 
 
-### Updates (Nov 2026):
+### Updates (Dec 2026):
 * Our paper **Bi-objective Bilevel Interdiction Models for Sex Trafficking Disruption** was accepted for publication at the _Socio-Economic Policy Sciences (SEPS)_ journal.
+* I became a reviewer for the **INFORMS Journal on COmputing (IJOC)**.
 * I became a reviewer for the **European Journal of Operational Research (EJOR)** and **IISE Transactions**.
 * I organized and chaired a very interesting session in the PSOR track of the 2026 INFORMS Annual Meeting in San Francisco, CA. The session was title **Disrupting Illicit Supply Chains** and we had a very nice mix of presentations.
 * I presented part of my research at the 2026 INFORMS Annual Meeting in San Francisco, CA. The title of my presentation was **Bi-objective Bilevel Interdiction Models for Sex Trafficking Disruption**.
