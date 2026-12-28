@@ -8,8 +8,8 @@ My CV can be found here (last update Dec 2026): [CV_DanielSilva](https://github.
 
 ### Updates (Dec 2026):
 * Our paper [**Bi-objective Bilevel Interdiction Models for Sex Trafficking Disruption**](https://www.sciencedirect.com/science/article/abs/pii/S0038012126002600) was published (online) at the _Socio-Economic Policy Sciences (SEPS)_ journal.
-* I became a reviewer for the **INFORMS Journal on Computing (IJOC)**.
-* I became a reviewer for the **European Journal of Operational Research (EJOR)** and **IISE Transactions**.
+* I became a reviewer for the [**INFORMS Journal on Computing (IJOC)**](https://pubsonline.informs.org/journal/ijoc).
+* I became a reviewer for the [**European Journal of Operational Research (EJOR)**](https://www.sciencedirect.com/journal/european-journal-of-operational-research) and [**IISE Transactions**](https://www.tandfonline.com/journals/uiie21).
 * I organized and chaired a very interesting session in the PSOR track of the 2026 INFORMS Annual Meeting in San Francisco, CA. The session was title **Disrupting Illicit Supply Chains** and we had a very nice mix of presentations.
 * I presented part of my research at the 2026 INFORMS Annual Meeting in San Francisco, CA. The title of my presentation was **Bi-objective Bilevel Interdiction Models for Sex Trafficking Disruption**.
 * I presented my research at the Department of Industrial and Systems Engineering seminar series at the University of Florida on Oct 30. My presentation was titled **Bilevel Interdiction Models for Human Trafficking Disruption**. Many thanks to Dr. Aleks Kazachkov and the INFORMS Student Chapter for the invitation!
@@ -18,11 +18,11 @@ My CV can be found here (last update Dec 2026): [CV_DanielSilva](https://github.
 * I presented at the University of Louisville INFORMS Student Chapter **Job Talks**. It was great conversation.
 * I presented our work on **A Robust Bilevel Interdiction Problem with Applications in Human Trafficking Disruption** at the  **2026 INFORMS Optimization Society Conference** in Atlanta.
 * I presented part of my research on bilevel interdiction models to disrupt human trafficking networks at the Florida Poly graduate seminar series.
-* I became a reviewer for **Manufacturing and Service Operations Management (MSOM)** and **OMEGA - The International Journal of Management Sciences**.
+* I became a reviewer for [**Manufacturing and Service Operations Management (MSOM)**](https://pubsonline.informs.org/toc/msom/current) and [**OMEGA - The International Journal of Management Sciences**.](https://www.sciencedirect.com/journal/omega)
 * I am teaching two incredible courses this semester: EIN 4522 - Systems Modeling and Optimization, and EGN 1008 - Engineering Explorations.
 * I chaired an amazing session on Disrupting Human Trafficking within the Public Sector Operations Reseach (PSOR) cluester at the **2025 INFORMS Annual Meeting** in Atlanta, GA.
 * I presented part of my research on a robust interdiction problem with applications in human trafficking disruption at an invited session on recent advances in network optimization at the **2025 INFORMS Annual Meeting** in Atlanta, GA.
-* I became a reviewer for **Naval Research Logistics** and **Socio-Economic Planning Sciences**. 
+* I became a reviewer for [**Naval Research Logistics**](https://onlinelibrary.wiley.com/journal/15206750) and [**Socio-Economic Planning Sciences**](https://www.sciencedirect.com/journal/socio-economic-planning-sciences). 
 * I started my journey as an assistant professor of industrial engineering. I am teaching EIN 4313 - Uncertainty Modeling and Analysis, and EGN 1213 - Engineering Computing: MATLAB Applications for Engineers.
 * I successfuly completed my Ph.D. dissertation defense and effectively completed my Ph.D. program in Industrial Engineering (Operations Research track) at Clemson University. This has been quite a ride! My [dissertation](https://open.clemson.edu/all_dissertations/4066/) focused on bilevel network interdiction models for human trafficking disruption and provides strong methodological developments for planing interventions into human trafficking networks with considerations of traffickers reaction.
 * I organized and chaired an awesome session, **OR for Societal Good I**, at the **IISE Annual Conference \& Expo 2025** in Atlanta.
@@ -30,10 +30,10 @@ My CV can be found here (last update Dec 2026): [CV_DanielSilva](https://github.
 * Our paper [**A Bilevel Network Interdiction Problem to Minimize the Number of Active Special Arcs in the Maximum Flow**](https://pubsonline.informs.org/doi/abs/10.1287/ijoc.2023.0423?journalCode=ijoc) was published at INFORMS Journal on Computing.
 * I presented **A Bilevel Network Intercition Problem with Applications in Human Trafficking Disruption** at the PhD Seminar Series promoted by the INFORMS Student Chapter at Texas Tech University. It was a great experience with very interested students and faculty.
 * I've accepted a position of **Assistant Professor** of the Department of Mechanical and Industrial Engineering at **Florida Polytechnic University** starting in August. I am extremely excited about it!
-* Our article on **The First Southeast INFORMS Student Chapter Retreat** was published at the Fall-Winter issue of ORMS Tomorrow [ORMS Tomorrow](https://lnkd.in/eahQf8sq).
+* Our article on [**The First Southeast INFORMS Student Chapter Retreat**](https://lnkd.in/eahQf8sq) was published at the Fall-Winter issue of ORMS Tomorrow.
 * I presented part of our research on a Robust Bilevel Network Interdiction Problem inspired by Human Trafficking Disruption at the 2024 INFORMS Annual Meeting in Seattle.
 * Our Clemson University INFORMS Student Chapter was select to be recognized with the Magna Cum Laude Award at the 2024 INFORMS Annual Meeting in Seattle in October!
-* Our paper (with Dr. Kelly Sullivan, UARK) [**An Optimization-Based Monte Carlo Method for Estimating the Two-Terminal Survival Signature of Networks with Two Component Classes**](http://doi.org/10.1002/nav.22218). is published at Naval Research Logistics (NRL).
+* Our paper (with Dr. Kelly Sullivan, UARK) [**An Optimization-Based Monte Carlo Method for Estimating the Two-Terminal Survival Signature of Networks with Two Component Classes**](http://doi.org/10.1002/nav.22218) is published at Naval Research Logistics (NRL).
 * I am teaching **IE3800 - Deterministic Operations Research** this Fall semester and I am extremely excited about it!
 * I completed the [Traiblazers in Engineering](https://engineering.purdue.edu/Engr/Trailblazers) program and I am now an offical [fellow](https://engineering.purdue.edu/Engr/Trailblazers/Fellows/2024/Lopes) of the class of 2024.
 * I successfully completed the IISE Future Faculty Fellow (3F) program, with the closing ceremonies being held the IISE Annual Conference & Expo in Montreal, Canada. This was a superb program, beyond all my expectations.  
